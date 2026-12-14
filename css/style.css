@@ -1,0 +1,55 @@
+	
+	
+:root {
+	
+	--font-size-sm : 0.75rem;
+	--font-size-base : 0.875rem;
+	--font-size-lg : 1rem;
+	--font-size-xl : 1.25rem;
+	--font-size-2xl : 1.5rem;
+	--font-size-3xl : 1.75rem;
+	--font-size-4xl : 2rem;
+
+	--color-brand-primary : #2f5d8c;
+	--color-background-page : #f5f1e8;
+	--color-text-primary : #4a5873;
+	--color-accent : #a8481f;
+	--color-background-secondary : #ebe7dd;
+	--color-surface-default : #fff;
+	--color-border-divider : #4A5873;
+
+	--space-xs : 0.5rem;
+	--space-3xs : 0.25rem;
+	--space-2xl : 1rem;
+	--space-2xl : 1.5rem;
+	--space-5xl : 2rem;
+
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/inter-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/inter-latin-600-normal.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('/assets/fonts/lora-latin-400-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('/assets/fonts/lora-latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
