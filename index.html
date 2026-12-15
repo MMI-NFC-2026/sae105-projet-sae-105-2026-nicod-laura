@@ -8,14 +8,101 @@
 </head>
 <body>
     <header>
-        <a href="/index.html">Note H</a>
-        <p>D'ada Lovelace à l'IA</p>
-        <a href="/">
-            <img src="/assets/icons/Menu.svg" alt="">
+    <a href="/index.html">Note H</a>
+    <p>D’Ada Lovelace à l’IA</p>
+
+    <button type="button"
+            popovertarget="menu-principal"
+            aria-label="Ouvrir le menu">
+        <img src="/assets/icons/Menu.svg" alt="">
+    </button>
+
+    <nav id="menu-principal" popover aria-label="Menu principal">
+        <p>Explorer Note H</p>
+        <button type="button"
+            popovertarget="menu-principal"
+            popovertargetaction="hide"
+            aria-label="Fermer le menu">
+            <img src="/assets/icons/fermer.svg" alt="">
+        </button>
+
+        <ul>
+            <li><a href="/index.html" lang="fr" aria-current="page">FR</a></li>
+            <li><a href="/en/home.html" lang="en">/ EN</a></li>
+        </ul>
+
+        <a href="/index.html">Accueil 
+            <span aria-hidden="true">→</span>
         </a>
-        <p>FR</p>
-        <a href="/en/home.html" lang="en">/ EN</a>
-    </header>
+
+        <p>Les articles</p>
+        <ul>
+            <li>
+                <a href="/fr/futur-anterieur.html">
+                    <span>Article 1</span>
+                    <p>C’est quoi le futur antérieur ?</p>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/fr/ia-aujourdhui.html">
+                    <span>Article 2</span>
+                    <p>L’IA aujourd’hui : la machine crée-t-elle vraiment ?</p>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/fr/debat.html">
+                    <span>Article 3</span>
+                    <p>Ada Lovelace avait-elle raison ? Une machine peut-elle créer ?</p>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/fr/imitation-game.html">
+                    <span>Article 4</span>
+                    <p>Imitation Game : le film qui raconte Alan Turing</p>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/fr/ada-lovelace.html">
+                    <span>Article 5</span>
+                    <p>Ada ou la beauté des nombres : redécouvrir la pionnière</p>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+        </ul>
+
+        <p>À découvrir aussi</p>
+        <ul>
+            <li>
+                <a href="/fr/frise.html">Frise des inventions 
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+            <li>
+                <a href="/fr/film.html">Lien avec des films 
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+            <li>
+                <a href="/fr/glossaire.html">Glossaire 
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+            <li>
+                <a href="/fr/contact-apropos.html">À propos &amp; contact 
+                    <span aria-hidden="true">→</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
 
     <main>
         <p>Futur Antérieur</p>
@@ -89,9 +176,12 @@
     <footer>
         <h2>Note H</h2>
         <p>D’Ada Lovelace à l’IA</p>
-        <a href="/index.html">Accueil</a>
-        <a href="/fr/contact-apropos.html">À propos / Contact</a>
-        <a href="/fr/mentions.html">Mentions légales</a>
+        
+        <nav>
+            <a href="/index.html">Accueil</a>
+            <a href="/fr/contact-apropos.html">À propos / Contact</a>
+            <a href="/fr/mentions.html">Mentions légales</a>
+        </nav>
 
         <p>Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMI de Montbéliard.</p>
         <p>Laura Nicod · MM1 C2 ·<a href="mailto:laura.nicod@edu.univ-fcomte.fr">Me contacter</a></p>
