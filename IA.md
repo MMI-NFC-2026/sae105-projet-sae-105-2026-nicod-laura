@@ -8,4 +8,5 @@ Maquette
 - 14/12 : J'ai utilisé l'IA de Figma pour uniformiser ma maquette 
 
 HTML
-- 15/12 : J'ai demandé à Claude pour comprendre comment faire la frise des inventions
+- 15/12 : J'ai demandé à Claude pour comprendre comment faire la frise des inventions.
+Après avoir fini les pages, j'ai demandée à ChatGPT de me corriger.
