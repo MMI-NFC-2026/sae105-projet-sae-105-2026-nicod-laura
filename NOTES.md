@@ -7,7 +7,7 @@ Au fil du projet, pour chaque section : tes choix, ce que tu as essayé, ce qui
 - Sur la page d'accueil, j'ai uniformisée les espaces et ajouté un lien vers l'article dans la rubrique "Cinq articles pour comprendre"
 - J'ai utilisée les variables de couleurs et d'espacements sur toutes les pages
 ## Le HTML
-
+- Pour la bande annonce, j'ai essayé de télécharger la vidéo puis j'ai mis directement un lien depuis YouTube
 ## Le bilingue
 
 ## Le CSS

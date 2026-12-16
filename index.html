@@ -7,97 +7,101 @@
     <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-    <header>
-    <a href="/index.html">Note H</a>
-    <p>D’Ada Lovelace à l’IA</p>
+    <header class="entete">
+    <a class="entete__logo" href="/index.html">Note H</a>
+    <p class="entete__signature">D’Ada Lovelace à l’IA</p>
 
-    <button type="button"
+    <button class="entete__bouton-menu"
+            type="button"
             popovertarget="menu-principal"
             aria-label="Ouvrir le menu">
         <img src="/assets/icons/Menu.svg" alt="">
     </button>
 
-    <nav id="menu-principal" popover aria-label="Menu principal">
-        <p>Explorer Note H</p>
-        <button type="button"
+    <nav class="menu" id="menu-principal" popover aria-label="Menu principal">
+        <p class="menu__rubrique">Explorer Note H</p>
+        <button class="menu__fermer"
+            type="button"
             popovertarget="menu-principal"
             popovertargetaction="hide"
             aria-label="Fermer le menu">
-            <img src="/assets/icons/fermer.svg" alt="">
+            <span>Fermer</span>
+            <img src="/assets/icons/fermer.svg" alt=""> 
         </button>
 
-        <ul>
-            <li><a href="/index.html" lang="fr" aria-current="page">FR</a></li>
-            <li><a href="/en/home.html" lang="en">/ EN</a></li>
+        <ul class="menu__langues">
+            <li class="menu__element"><a class="menu__lien-langue" href="/index.html" lang="fr" aria-current="page">FR</a></li>
+            <li class="menu__element"><a class="menu__lien-langue" href="/en/home.html" lang="en">/ EN</a></li>
         </ul>
 
-        <a href="/index.html">Accueil 
-            <span aria-hidden="true">→</span>
+        <a class="menu__lien menu__lien--accueil" href="/index.html">Accueil 
+            <span class="menu__fleche" aria-hidden="true">→</span>
         </a>
 
-        <p>Les articles</p>
-        <ul>
-            <li>
-                <a href="/fr/futur-anterieur.html">
-                    <span>Article 1</span>
-                    <p>C’est quoi le futur antérieur ?</p>
-                    <span aria-hidden="true">→</span>
+        <p class="menu__rubrique">Les articles</p>
+
+        <ul class="menu__liste">
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/futur-anterieur.html">
+                    <span class="menu__numero">Article 1</span>
+                    <p class="menu__nom-article">C’est quoi le futur antérieur ?</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/ia-aujourdhui.html">
-                    <span>Article 2</span>
-                    <p>L’IA aujourd’hui : la machine crée-t-elle vraiment ?</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/ia-aujourdhui.html">
+                    <span class="menu__numero">Article 2</span>
+                    <p class="menu__nom-article">L’IA aujourd’hui : la machine crée-t-elle vraiment ?</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/debat.html">
-                    <span>Article 3</span>
-                    <p>Ada Lovelace avait-elle raison ? Une machine peut-elle créer ?</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/debat.html">
+                    <span class="menu__numero">Article 3</span>
+                    <p class="menu__nom-article">Ada Lovelace avait-elle raison ? Une machine peut-elle créer ?</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/imitation-game.html">
-                    <span>Article 4</span>
-                    <p>Imitation Game : le film qui raconte Alan Turing</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/imitation-game.html">
+                    <span class="menu__numero">Article 4</span>
+                    <p class="menu__nom-article">Imitation Game : le film qui raconte Alan Turing</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/ada-lovelace.html">
-                    <span>Article 5</span>
-                    <p>Ada ou la beauté des nombres : redécouvrir la pionnière</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/ada-lovelace.html">
+                    <span class="menu__numero">Article 5</span>
+                    <p class="menu__nom-article">Ada ou la beauté des nombres : redécouvrir la pionnière</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
         </ul>
 
-        <p>À découvrir aussi</p>
-        <ul>
-            <li>
-                <a href="/fr/frise.html">Frise des inventions 
-                    <span aria-hidden="true">→</span>
+        <p class="menu__rubrique">À découvrir aussi</p>
+        <ul class="menu__liste">
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/frise.html">Frise des inventions 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
-            <li>
-                <a href="/fr/film.html">Lien avec des films 
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/film.html">Lien avec des films 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
-            <li>
-                <a href="/fr/glossaire.html">Glossaire 
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/glossaire.html">Glossaire 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
-            <li>
-                <a href="/fr/contact-apropos.html">À propos &amp; contact 
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/contact-apropos.html">À propos &amp; contact 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
         </ul>
@@ -173,18 +177,18 @@
         </ul>
     </main>
 
-    <footer>
-        <h2>Note H</h2>
-        <p>D’Ada Lovelace à l’IA</p>
+    <footer class="pied-page">
+        <h2 class="pied-page__titre">Note H</h2>
+        <p class="pied-page__signature">D’Ada Lovelace à l’IA</p>
         
-        <nav aria-label="Navigation de pied de page">
-            <a href="/index.html">Accueil</a>
-            <a href="/fr/contact-apropos.html">À propos / Contact</a>
-            <a href="/fr/mentions.html">Mentions légales</a>
+        <nav class="pied-page__navigation" aria-label="Navigation de pied de page">
+            <a class="pied-page__lien" href="/index.html">Accueil</a>
+            <a class="pied-page__lien" href="/fr/contact-apropos.html">À propos / Contact</a>
+            <a class="pied-page__lien" href="/fr/mentions.html">Mentions légales</a>
         </nav>
 
-        <p>Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMI de Montbéliard.</p>
-        <p>Laura Nicod · MM1 C2 · <a href="mailto:laura.nicod@edu.univ-fcomte.fr">Me contacter</a></p>
+        <p class="pied-page__texte">Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMI de Montbéliard.</p>
+        <p class="pied-page__credit">Laura Nicod · MM1 B2 · <a class="pied-page__lien-contact" href="mailto:laura.nicod@edu.univ-fcomte.fr">Me contacter</a></p>
     </footer>
 </body>
 </html>
