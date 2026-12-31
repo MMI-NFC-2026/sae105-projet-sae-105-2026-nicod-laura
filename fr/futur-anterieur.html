@@ -6,111 +6,124 @@
     <title>C'est quoi le futur antérieur ?</title>
     <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
-    <header>
-    <a href="/index.html">Note H</a>
-    <p>D’Ada Lovelace à l’IA</p>
+<body class="page-futur-anterieur">
+    <header class="entete">
+    <a class="entete__logo" href="/index.html">Note H</a>
+    <p class="entete__signature">D’Ada Lovelace à l’IA</p>
 
-    <button type="button"
+    <button class="entete__bouton-menu"
+            type="button"
             popovertarget="menu-principal"
             aria-label="Ouvrir le menu">
         <img src="/assets/icons/Menu.svg" alt="">
     </button>
 
-    <nav id="menu-principal" popover aria-label="Menu principal">
-        <p>Explorer Note H</p>
-        <button type="button"
+    <nav class="entete__langues" aria-label="Langue">
+        <a href="/index.html" lang="fr" aria-current="page">FR</a>
+        <a href="/en/home.html" lang="en">/ EN</a>
+    </nav>
+
+    <nav class="menu" id="menu-principal" popover aria-label="Menu principal">
+        <div class="menu__entete">
+            <span class="menu__marque">Note H</span>
+            <span class="menu__signature">D’Ada Lovelace à l’IA</span>
+        </div>
+        <button class="menu__fermer"
+            type="button"
             popovertarget="menu-principal"
             popovertargetaction="hide"
             aria-label="Fermer le menu">
-            <img src="/assets/icons/fermer.svg" alt="">
+            <span>Fermer</span>
+            <img src="/assets/icons/fermer.svg" alt=""> 
         </button>
-
-        <ul>
-            <li><a href="/index.html" lang="fr">FR</a></li>
-            <li><a href="/en/home.html" lang="en">/ EN</a></li>
+        <ul class="menu__langues">
+            <li class="menu__element"><a class="menu__lien-langue" href="/index.html" lang="fr" aria-current="page">FR</a></li>
+            <li class="menu__element"><a class="menu__lien-langue" href="/en/home.html" lang="en">/ EN</a></li>
         </ul>
 
-        <a href="/index.html">Accueil 
-            <span aria-hidden="true">→</span>
+        <p class="menu__rubrique">Explorer Note H</p>
+
+        <a class="menu__lien menu__lien--accueil" href="/index.html">Accueil 
+            <span class="menu__fleche" aria-hidden="true">→</span>
         </a>
 
-        <p>Les articles</p>
-        <ul>
-            <li>
-                <a href="/fr/futur-anterieur.html">
-                    <span>Article 1</span>
-                    <p>C’est quoi le futur antérieur ?</p>
-                    <span aria-hidden="true">→</span>
+        <p class="menu__rubrique">Les articles</p>
+
+        <ul class="menu__liste">
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/futur-anterieur.html">
+                    <span class="menu__numero">Article 1</span>
+                    <p class="menu__nom-article">C’est quoi le futur antérieur ?</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/ia-aujourdhui.html">
-                    <span>Article 2</span>
-                    <p>L’IA aujourd’hui : la machine crée-t-elle vraiment ?</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/ia-aujourdhui.html">
+                    <span class="menu__numero">Article 2</span>
+                    <p class="menu__nom-article">L’IA aujourd’hui : la machine crée-t-elle vraiment ?</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/debat.html">
-                    <span>Article 3</span>
-                    <p>Ada Lovelace avait-elle raison ? Une machine peut-elle créer ?</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/debat.html">
+                    <span class="menu__numero">Article 3</span>
+                    <p class="menu__nom-article">Ada Lovelace avait-elle raison ? Une machine peut-elle créer ?</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/imitation-game.html">
-                    <span>Article 4</span>
-                    <p>Imitation Game : le film qui raconte Alan Turing</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/imitation-game.html">
+                    <span class="menu__numero">Article 4</span>
+                    <p class="menu__nom-article">Imitation Game : le film qui raconte Alan Turing</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
 
-            <li>
-                <a href="/fr/ada-lovelace.html">
-                    <span>Article 5</span>
-                    <p>Ada ou la beauté des nombres : redécouvrir la pionnière</p>
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien menu__lien--article" href="/fr/ada-lovelace.html">
+                    <span class="menu__numero">Article 5</span>
+                    <p class="menu__nom-article">Ada ou la beauté des nombres : redécouvrir la pionnière</p>
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
         </ul>
 
-        <p>À découvrir aussi</p>
-        <ul>
-            <li>
-                <a href="/fr/frise.html">Frise des inventions 
-                    <span aria-hidden="true">→</span>
+        <p class="menu__rubrique">À découvrir aussi</p>
+        <ul class="menu__liste">
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/frise.html">Frise des inventions 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
-            <li>
-                <a href="/fr/film.html">Lien avec des films 
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/film.html">Lien avec des films 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
-            <li>
-                <a href="/fr/glossaire.html">Glossaire 
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/glossaire.html">Glossaire 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
-            <li>
-                <a href="/fr/contact-apropos.html">À propos &amp; contact 
-                    <span aria-hidden="true">→</span>
+            <li class="menu__element">
+                <a class="menu__lien" href="/fr/contact-apropos.html">À propos &amp; contact 
+                    <span class="menu__fleche" aria-hidden="true">→</span>
                 </a>
             </li>
         </ul>
     </nav>
-    </header>
+</header>
 
     <main>
         <a href="/index.html">← Accueil</a>
-        <p>Le concept</p>
+        <p class="surtitre">Le concept</p>
         <h1>C’est quoi le futur antérieur ?</h1>
-        <p>En grammaire, c’est le temps de ce qui sera déjà accompli. Ici, c’est une façon de regarder en arrière un futur que d’autres ont imaginé. En 1843, Ada Lovelace en a imaginé un : celui des machines qui créent.</p>
-        <p>Par Laura Nicod · 2 min de lecture</p>
-        <p>Mots-clés : Ada Lovelace, machine analytique, futur antérieur</p>
+        <p class="chapo">En grammaire, c’est le temps de ce qui sera déjà accompli. Ici, c’est une façon de regarder en arrière un futur que d’autres ont imaginé. En 1843, Ada Lovelace en a imaginé un : celui des machines qui créent.</p>
+        <p class="meta">Par Laura Nicod · 2 min de lecture</p>
+        <p class="meta">Mots-clés : Ada Lovelace, machine analytique, futur antérieur</p>
         <img src="/assets/img/img-article/futuranterieur.webp" alt="Illustration du futur antérieur">
         <h2>Un temps de grammaire, une façon de regarder</h2>
         <p>Le futur antérieur est le temps de l’action qui sera terminée avant une autre action à venir : pour l’employer, on se place dans l’avenir et on regarde en arrière. Ce site propose le chemin inverse. Il remonte en 1843 pour voir comment on imaginait l’avenir, puis le compare à ce que nous vivons aujourd’hui.</p>
